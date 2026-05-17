@@ -1,0 +1,5 @@
+threshold,bins_considered,shared_vocab_all_bins
+5,4,10610
+10,4,7042
+20,4,4614
+50,4,2461

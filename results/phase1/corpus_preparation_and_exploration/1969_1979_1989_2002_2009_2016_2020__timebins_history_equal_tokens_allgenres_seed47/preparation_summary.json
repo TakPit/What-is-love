@@ -1,0 +1,18 @@
+{
+  "input_files_seen": 10,
+  "rows_seen": 3179588,
+  "rows_missing_required": 116,
+  "rows_invalid_year": 0,
+  "rows_empty_lyrics": 0,
+  "rows_outside_requested_bins": 766785,
+  "rows_in_requested_bins": 2412687,
+  "rows_kept_for_training": 307450,
+  "global_repeated_fillers_normalized": 147857,
+  "global_filler_tokens_removed": 1082756,
+  "global_one_char_tokens_dropped": 237401,
+  "rows_after_genre_filter": 2412687,
+  "rows_filtered_out_by_genre": 0,
+  "genre_filter": [],
+  "balance_manifest_rows_kept_for_training": 2412684,
+  "balance_manifest_rows_in_requested_bins": 2412687
+}

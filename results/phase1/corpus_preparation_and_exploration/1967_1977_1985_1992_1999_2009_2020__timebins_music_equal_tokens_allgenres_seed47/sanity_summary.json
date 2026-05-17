@@ -1,0 +1,97 @@
+{
+  "bin_labels": [
+    "1967_1976",
+    "1977_1984",
+    "1985_1991",
+    "1992_1998",
+    "1999_2008",
+    "2009_2019"
+  ],
+  "warnings": [],
+  "missing_targets": {},
+  "token_imbalance": {
+    "min_bin": "1967_1976",
+    "min_tokens": 11477776,
+    "max_bin": "2009_2019",
+    "max_tokens": 11477777,
+    "max_over_min_ratio": 1.0
+  },
+  "balance": {
+    "balance_mode": "equal_tokens",
+    "stratify_by": "none",
+    "seed": 47,
+    "target_tokens": 11477776,
+    "reference_bin": "1967_1976",
+    "original_tokens_by_bin": {
+      "1967_1976": 11477776,
+      "1977_1984": 13288006,
+      "1985_1991": 18064934,
+      "1992_1998": 35792942,
+      "1999_2008": 98203025,
+      "2009_2019": 472916487
+    },
+    "original_songs_by_bin": {
+      "1967_1976": 60061,
+      "1977_1984": 62026,
+      "1985_1991": 80667,
+      "1992_1998": 155607,
+      "1999_2008": 415968,
+      "2009_2019": 1649678
+    },
+    "selected_song_count": 303279
+  },
+  "threshold_summary": {
+    "5": {
+      "shared_vocab_all_bins": 15711,
+      "per_bin_vocab": {
+        "1967_1976": 25340,
+        "1977_1984": 26808,
+        "1985_1991": 28718,
+        "1992_1998": 32931,
+        "1999_2008": 32616,
+        "2009_2019": 32544
+      }
+    },
+    "10": {
+      "shared_vocab_all_bins": 11392,
+      "per_bin_vocab": {
+        "1967_1976": 17259,
+        "1977_1984": 18461,
+        "1985_1991": 19614,
+        "1992_1998": 22367,
+        "1999_2008": 21981,
+        "2009_2019": 22040
+      }
+    },
+    "20": {
+      "shared_vocab_all_bins": 8079,
+      "per_bin_vocab": {
+        "1967_1976": 11583,
+        "1977_1984": 12361,
+        "1985_1991": 13109,
+        "1992_1998": 14890,
+        "1999_2008": 14615,
+        "2009_2019": 14702
+      }
+    },
+    "50": {
+      "shared_vocab_all_bins": 4933,
+      "per_bin_vocab": {
+        "1967_1976": 6742,
+        "1977_1984": 7115,
+        "1985_1991": 7460,
+        "1992_1998": 8326,
+        "1999_2008": 8222,
+        "2009_2019": 8251
+      }
+    }
+  },
+  "interpretation_notes": [
+    "Use bin_summary.csv to compare corpus size and token-quality diagnostics across the requested bins.",
+    "Use target_word_counts_by_bin.csv to check whether key analysis words remain available after rebinning or balancing.",
+    "Use threshold_coverage_by_bin.csv and shared_vocab_intersection.csv to anticipate stability for later embedding alignment and focused analysis.",
+    "The gzipped files in sentences_by_bin/ are the training-ready text corpora for the same bin specification.",
+    "If balance_mode is equal_tokens, consult balance_by_bin.csv and balance_by_genre.csv to confirm how closely downsampled bins match the shared token budget and original within-bin genre mix.",
+    "If balance_mode is genre_fixed_quotas, consult balance_summary.json and balance_by_genre.csv to confirm the retained genres and the realized per-bin song quotas."
+  ]
+}

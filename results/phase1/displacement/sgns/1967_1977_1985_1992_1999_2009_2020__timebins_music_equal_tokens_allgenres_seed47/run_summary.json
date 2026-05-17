@@ -1,0 +1,24 @@
+{
+  "alignment_run_dir": "results\\phase1\\alignment\\sgns",
+  "output_dir": "results\\phase1\\displacement\\sgns",
+  "ordered_labels": [
+    "1967_1976",
+    "1977_1984",
+    "1985_1991",
+    "1992_1998",
+    "1999_2008",
+    "2009_2019"
+  ],
+  "num_labels": 6,
+  "total_wall_seconds": 21.427473068237305,
+  "top_level_files": {
+    "run_config_json": "results\\phase1\\displacement\\sgns\\run_config.json",
+    "comparison_manifest_csv": "results\\phase1\\displacement\\sgns\\comparison_manifest.csv",
+    "whole_range_summary_json": "results\\phase1\\displacement\\sgns\\whole_range\\1967_1976_to_2009_2019.summary.json",
+    "stable_all_labels_summary_json": "results\\phase1\\displacement\\sgns\\stable_all_labels\\stable_all_labels.summary.json",
+    "target_trajectories_csv": "results\\phase1\\displacement\\sgns\\targets\\target_trajectories.csv",
+    "target_neighbors_json": "results\\phase1\\displacement\\sgns\\targets\\target_neighbors.json",
+    "interpretation_notes_json": "results\\phase1\\displacement\\sgns\\interpretation\\interpretation_notes.json",
+    "vocabulary_overview_json": "results\\phase1\\displacement\\sgns\\vocabulary_overview.json"
+  }
+}

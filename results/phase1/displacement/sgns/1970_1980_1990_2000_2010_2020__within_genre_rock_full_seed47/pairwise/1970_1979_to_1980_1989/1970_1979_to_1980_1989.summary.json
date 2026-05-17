@@ -1,0 +1,65 @@
+{
+  "comparison_name": "1970_1979_to_1980_1989",
+  "left_label": "1970_1979",
+  "right_label": "1980_1989",
+  "n_words_full": 2020,
+  "n_words_clean": 1922,
+  "distance_stats_full": {
+    "n": 2020,
+    "mean": 0.2836136475943103,
+    "median": 0.27493447065353394,
+    "std": 0.08464377517091656,
+    "min": 0.10171127319335938,
+    "p01": 0.12260945737361909,
+    "p05": 0.15925690531730652,
+    "p25": 0.22444243729114532,
+    "p75": 0.3346666544675827,
+    "p95": 0.4377485692501068,
+    "p99": 0.5141033694148062,
+    "max": 0.6242584586143494
+  },
+  "distance_stats_clean": {
+    "n": 1922,
+    "mean": 0.28295242302623674,
+    "median": 0.27430155873298645,
+    "std": 0.08208909481316644,
+    "min": 0.10666799545288086,
+    "p01": 0.13221171736717224,
+    "p05": 0.16383391618728638,
+    "p25": 0.2250313013792038,
+    "p75": 0.33391815423965454,
+    "p95": 0.4333143353462219,
+    "p99": 0.5028665572404861,
+    "max": 0.6242584586143494
+  },
+  "distance_vs_log_min_count_spearman_full": {
+    "rho": -0.3027271530444428,
+    "pvalue": 4.433976944892558e-44
+  },
+  "distance_vs_log_min_count_spearman_clean": {
+    "rho": -0.2845012484388879,
+    "pvalue": 4.104822590736557e-37
+  },
+  "distance_vs_log_mean_count_spearman_full": {
+    "rho": -0.26570281234533755,
+    "pvalue": 5.491440053418345e-34
+  },
+  "distance_vs_log_mean_count_spearman_clean": {
+    "rho": -0.24432757387332835,
+    "pvalue": 1.6081988088544276e-27
+  },
+  "distance_vs_count_ratio_spearman_full": {
+    "rho": 0.16195868349272635,
+    "pvalue": 2.424366072589552e-13
+  },
+  "distance_vs_count_ratio_spearman_clean": {
+    "rho": 0.17574774110382974,
+    "pvalue": 8.46932285722828e-15
+  },
+  "files": {
+    "full_csv": "results\\phase1\\displacement\\sgns\\1970_1980_1990_2000_2010_2020__within_genre_rock_full_seed47\\pairwise\\1970_1979_to_1980_1989\\1970_1979_to_1980_1989.full.csv",
+    "clean_csv": "results\\phase1\\displacement\\sgns\\1970_1980_1990_2000_2010_2020__within_genre_rock_full_seed47\\pairwise\\1970_1979_to_1980_1989\\1970_1979_to_1980_1989.clean.csv",
+    "neighbors_json": "results\\phase1\\displacement\\sgns\\1970_1980_1990_2000_2010_2020__within_genre_rock_full_seed47\\pairwise\\1970_1979_to_1980_1989\\1970_1979_to_1980_1989.neighbors.json",
+    "summary_json": "results\\phase1\\displacement\\sgns\\1970_1980_1990_2000_2010_2020__within_genre_rock_full_seed47\\pairwise\\1970_1979_to_1980_1989\\1970_1979_to_1980_1989.summary.json"
+  }
+}

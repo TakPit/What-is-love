@@ -1,0 +1,25 @@
+label,axis_id,axis_label,target,score,axis_norm,positive_anchors_used_n,negative_anchors_used_n
+1980_1989,affection_vs_conflict,Affection vs. conflict,baby,0.005526912398636341,1.6506587266921997,2,3
+1990_1999,affection_vs_conflict,Affection vs. conflict,baby,0.09378982335329056,3.743842363357544,2,3
+2000_2009,affection_vs_conflict,Affection vs. conflict,baby,0.007025077473372221,3.4110214710235596,2,3
+2010_2019,affection_vs_conflict,Affection vs. conflict,baby,-0.059874191880226135,2.8277697563171387,2,3
+1980_1989,affection_vs_conflict,Affection vs. conflict,heart,-0.1721629649400711,1.6506587266921997,2,3
+1990_1999,affection_vs_conflict,Affection vs. conflict,heart,-0.06105003505945206,3.743842363357544,2,3
+2000_2009,affection_vs_conflict,Affection vs. conflict,heart,-0.0915747880935669,3.4110214710235596,2,3
+2010_2019,affection_vs_conflict,Affection vs. conflict,heart,-0.08948520570993423,2.8277697563171387,2,3
+1980_1989,affection_vs_conflict,Affection vs. conflict,love,0.024401027709245682,1.6506587266921997,2,3
+1990_1999,affection_vs_conflict,Affection vs. conflict,love,0.025661006569862366,3.743842363357544,2,3
+2000_2009,affection_vs_conflict,Affection vs. conflict,love,0.10265539586544037,3.4110214710235596,2,3
+2010_2019,affection_vs_conflict,Affection vs. conflict,love,0.14026696979999542,2.8277697563171387,2,3
+1980_1989,romance_vs_desire,Romance vs. desire,baby,-0.11400601267814636,1.6514091491699219,2,5
+1990_1999,romance_vs_desire,Romance vs. desire,baby,0.07271702587604523,3.294429302215576,2,5
+2000_2009,romance_vs_desire,Romance vs. desire,baby,0.044627659022808075,3.0967180728912354,2,5
+2010_2019,romance_vs_desire,Romance vs. desire,baby,0.07622483372688293,3.276012897491455,2,5
+1980_1989,romance_vs_desire,Romance vs. desire,heart,-0.08804024010896683,1.6514091491699219,2,5
+1990_1999,romance_vs_desire,Romance vs. desire,heart,-0.061089590191841125,3.294429302215576,2,5
+2000_2009,romance_vs_desire,Romance vs. desire,heart,-0.03130006417632103,3.0967180728912354,2,5
+2010_2019,romance_vs_desire,Romance vs. desire,heart,-0.08062645047903061,3.276012897491455,2,5
+1980_1989,romance_vs_desire,Romance vs. desire,love,0.10462528467178345,1.6514091491699219,2,5
+1990_1999,romance_vs_desire,Romance vs. desire,love,0.07453811168670654,3.294429302215576,2,5
+2000_2009,romance_vs_desire,Romance vs. desire,love,0.04704193025827408,3.0967180728912354,2,5
+2010_2019,romance_vs_desire,Romance vs. desire,love,0.07990320026874542,3.276012897491455,2,5

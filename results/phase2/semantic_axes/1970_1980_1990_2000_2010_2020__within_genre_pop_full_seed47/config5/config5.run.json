@@ -1,0 +1,149 @@
+{
+  "run_name": "config5",
+  "created_at_utc": "2026-05-07T17:54:23+00:00",
+  "created_by_script": "src/phase2/run_semantic_axes.py",
+  "config": "results\\phase2\\semantic_axes_preparation\\semantic_axes_config5.json",
+  "item_summary": "results\\phase2\\semantic_axes_preparation\\1970_1980_1990_2000_2010_2020__within_genre_pop_full_seed47\\config5\\config5.item_summary.csv",
+  "phase1_ready_json": "results\\phase1\\alignment\\sgns\\1970_1980_1990_2000_2010_2020__within_genre_pop_full_seed47\\phase2_ready.json",
+  "aligned_root": "results\\phase1\\alignment\\sgns\\1970_1980_1990_2000_2010_2020__within_genre_pop_full_seed47",
+  "parameters": {
+    "min_count": 20,
+    "neighbors_k": 15,
+    "pair_mode": "targets_only",
+    "custom_pair_file": null
+  },
+  "targets": [
+    "love",
+    "heart",
+    "lover",
+    "baby",
+    "sweetheart"
+  ],
+  "axes": [
+    {
+      "axis_id": "affection_vs_conflict",
+      "label": "Affection vs. conflict",
+      "positive_pole_name": "affection",
+      "negative_pole_name": "conflict",
+      "positive_anchors": [
+        "affection",
+        "care",
+        "comfort",
+        "concern",
+        "kindness",
+        "tenderness",
+        "trust",
+        "warmth"
+      ],
+      "negative_anchors": [
+        "anger",
+        "broken",
+        "fight",
+        "heartbreak",
+        "hurt",
+        "pain",
+        "tears",
+        "wound"
+      ]
+    },
+    {
+      "axis_id": "romance_vs_desire",
+      "label": "Romance vs. desire",
+      "positive_pole_name": "romance",
+      "negative_pole_name": "desire_sexuality",
+      "positive_anchors": [
+        "beloved",
+        "cherish",
+        "devotion",
+        "gentle",
+        "romance",
+        "sweetness",
+        "together"
+      ],
+      "negative_anchors": [
+        "body",
+        "desire",
+        "lust",
+        "pleasure",
+        "sex",
+        "skin",
+        "touch"
+      ]
+    },
+    {
+      "axis_id": "permanence_vs_transience",
+      "label": "Permanence vs. transience",
+      "positive_pole_name": "permanence",
+      "negative_pole_name": "transience",
+      "positive_anchors": [
+        "always",
+        "constant",
+        "endless",
+        "eternal",
+        "forever",
+        "lasting",
+        "permanent",
+        "stable"
+      ],
+      "negative_anchors": [
+        "brief",
+        "fading",
+        "fleeting",
+        "gone",
+        "leaving",
+        "passing",
+        "quickly",
+        "temporary"
+      ]
+    }
+  ],
+  "pairs": [
+    {
+      "word1": "baby",
+      "word2": "heart"
+    },
+    {
+      "word1": "baby",
+      "word2": "love"
+    },
+    {
+      "word1": "baby",
+      "word2": "lover"
+    },
+    {
+      "word1": "baby",
+      "word2": "sweetheart"
+    },
+    {
+      "word1": "heart",
+      "word2": "love"
+    },
+    {
+      "word1": "heart",
+      "word2": "lover"
+    },
+    {
+      "word1": "heart",
+      "word2": "sweetheart"
+    },
+    {
+      "word1": "love",
+      "word2": "lover"
+    },
+    {
+      "word1": "love",
+      "word2": "sweetheart"
+    },
+    {
+      "word1": "lover",
+      "word2": "sweetheart"
+    }
+  ],
+  "labels": [
+    "1970_1979",
+    "1980_1989",
+    "1990_1999",
+    "2000_2009",
+    "2010_2019"
+  ]
+}

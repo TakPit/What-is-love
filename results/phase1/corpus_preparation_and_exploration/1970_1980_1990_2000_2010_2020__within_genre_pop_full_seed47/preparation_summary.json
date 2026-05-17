@@ -1,0 +1,18 @@
+{
+  "input_files_seen": 10,
+  "rows_seen": 3179588,
+  "rows_missing_required": 116,
+  "rows_invalid_year": 0,
+  "rows_empty_lyrics": 0,
+  "rows_outside_requested_bins": 773085,
+  "rows_in_requested_bins": 2406387,
+  "rows_kept_for_training": 1082034,
+  "global_repeated_fillers_normalized": 487689,
+  "global_filler_tokens_removed": 3477265,
+  "global_one_char_tokens_dropped": 627474,
+  "rows_after_genre_filter": 1082037,
+  "rows_filtered_out_by_genre": 1324350,
+  "genre_filter": [
+    "pop"
+  ]
+}

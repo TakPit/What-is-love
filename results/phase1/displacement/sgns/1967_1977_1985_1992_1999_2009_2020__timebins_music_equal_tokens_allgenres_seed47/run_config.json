@@ -1,0 +1,29 @@
+{
+  "aligned_run_dir": "results\\phase1\\alignment\\sgns",
+  "output_dir": "results\\phase1\\displacement\\sgns",
+  "ordered_labels": [
+    "1967_1976",
+    "1977_1984",
+    "1985_1991",
+    "1992_1998",
+    "1999_2008",
+    "2009_2019"
+  ],
+  "targets": [
+    "baby",
+    "desire",
+    "heart",
+    "kiss",
+    "love"
+  ],
+  "pair_min_count": 20,
+  "stable_min_count": 20,
+  "neighbors_topn": 25,
+  "inspect_top_k_per_pair": 200,
+  "inspect_top_k_range": 200,
+  "measurement": {
+    "primary": "cosine_distance_on_aligned_vectors",
+    "adjacent_rate_proxy": "cosine_distance_between_consecutive_labels",
+    "whole_range": "cosine_distance_between_1967_1976_and_2009_2019"
+  }
+}

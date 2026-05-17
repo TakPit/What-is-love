@@ -1,0 +1,13 @@
+label,word1,word2,pair_label,similarity
+1980_1989,baby,heart,baby__heart,0.5607032775878906
+1990_1999,baby,heart,baby__heart,0.4348820745944977
+2000_2009,baby,heart,baby__heart,0.3564651906490326
+2010_2019,baby,heart,baby__heart,0.2369922399520874
+1980_1989,baby,love,baby__love,0.7392671704292297
+1990_1999,baby,love,baby__love,0.622494101524353
+2000_2009,baby,love,baby__love,0.44458574056625366
+2010_2019,baby,love,baby__love,0.3144720494747162
+1980_1989,heart,love,heart__love,0.7057791948318481
+1990_1999,heart,love,heart__love,0.6248063445091248
+2000_2009,heart,love,heart__love,0.5203384160995483
+2010_2019,heart,love,heart__love,0.33450034260749817

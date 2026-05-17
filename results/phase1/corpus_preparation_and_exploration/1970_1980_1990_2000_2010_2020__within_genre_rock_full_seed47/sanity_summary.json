@@ -1,0 +1,71 @@
+{
+  "bin_labels": [
+    "1970_1979",
+    "1980_1989",
+    "1990_1999",
+    "2000_2009",
+    "2010_2019"
+  ],
+  "warnings": [
+    "Token imbalance across bins is high (2010_2019 / 1970_1979 = 18.71)."
+  ],
+  "missing_targets": {},
+  "token_imbalance": {
+    "min_bin": "1970_1979",
+    "min_tokens": 3306587,
+    "max_bin": "2010_2019",
+    "max_tokens": 61875498,
+    "max_over_min_ratio": 18.7128
+  },
+  "balance": null,
+  "threshold_summary": {
+    "5": {
+      "shared_vocab_all_bins": 11415,
+      "per_bin_vocab": {
+        "1970_1979": 14380,
+        "1980_1989": 18649,
+        "1990_1999": 28078,
+        "2000_2009": 36109,
+        "2010_2019": 60022
+      }
+    },
+    "10": {
+      "shared_vocab_all_bins": 7917,
+      "per_bin_vocab": {
+        "1970_1979": 9555,
+        "1980_1989": 12485,
+        "1990_1999": 18936,
+        "2000_2009": 25072,
+        "2010_2019": 42637
+      }
+    },
+    "20": {
+      "shared_vocab_all_bins": 5417,
+      "per_bin_vocab": {
+        "1970_1979": 6211,
+        "1980_1989": 8194,
+        "1990_1999": 12421,
+        "2000_2009": 17241,
+        "2010_2019": 30605
+      }
+    },
+    "50": {
+      "shared_vocab_all_bins": 3105,
+      "per_bin_vocab": {
+        "1970_1979": 3362,
+        "1980_1989": 4503,
+        "1990_1999": 6990,
+        "2000_2009": 10114,
+        "2010_2019": 19360
+      }
+    }
+  },
+  "interpretation_notes": [
+    "Use bin_summary.csv to compare corpus size and token-quality diagnostics across the requested bins.",
+    "Use target_word_counts_by_bin.csv to check whether key analysis words remain available after rebinning or balancing.",
+    "Use threshold_coverage_by_bin.csv and shared_vocab_intersection.csv to anticipate stability for later embedding alignment and focused analysis.",
+    "The gzipped files in sentences_by_bin/ are the training-ready text corpora for the same bin specification.",
+    "If balance_mode is equal_tokens, consult balance_by_bin.csv and balance_by_genre.csv to confirm how closely downsampled bins match the shared token budget and original within-bin genre mix.",
+    "If balance_mode is genre_fixed_quotas, consult balance_summary.json and balance_by_genre.csv to confirm the retained genres and the realized per-bin song quotas."
+  ]
+}

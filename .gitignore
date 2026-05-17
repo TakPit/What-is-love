@@ -1,0 +1,86 @@
+﻿# Raw data
+data/**/*.parquet
+data/**/*.csv
+data/**/*.jsonl
+data/**/*.txt
+!data/**/README.md
+!**/.gitkeep
+
+# Copyrighted papers
+papers/*.pdf
+
+# Trained embeddings / model artifacts
+*.model
+*.kv
+*.vectors
+*.vectors.bin
+*.vectors.txt
+*.npy
+*.npz
+*.bin
+*.pkl
+*.pickle
+
+# Generated training corpora
+sentences_by_bin/
+sentences_by_decade/
+*.txt.gz
+
+# Heavy / messy result dumps
+results/**/_extracted_archives/
+results/old crap/
+results/**/old crap/
+results/**/model/
+results/**/pair_reports/
+results/**/*.full.csv
+results/**/target_neighbors.json
+results/**/target_neighbors.csv
+results/**/top_range_candidates.neighbors.json
+
+# Too deep / not needed for public repo
+results/phase1/alignment/
+results/phase1/training/
+
+# Keep useful phase1 displacement summaries only
+!results/phase1/displacement/
+!results/phase1/displacement/**
+
+# Archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Logs
+*.out
+*.err
+*.log
+slurm-*.out
+
+# Python / local cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Local-only files
+local_repo_structure.txt
+repo_structure.txt
+results_structure.txt
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Final public-cleanup overrides
+results/**/*target_neighbors*.csv
+results/**/*target_neighbors*.json
+results/**/*.neighbors.json
+results/**/*top_range_candidates*.json
+results/**/*.full.csv
+
+# Scratch notebook: keep ignored unless intentionally cleaned
+project.ipynb

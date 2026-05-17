@@ -1,0 +1,18 @@
+{
+  "input_files_seen": 10,
+  "rows_seen": 3179588,
+  "rows_missing_required": 116,
+  "rows_invalid_year": 0,
+  "rows_empty_lyrics": 0,
+  "rows_outside_requested_bins": 773085,
+  "rows_in_requested_bins": 2406387,
+  "rows_kept_for_training": 507020,
+  "global_repeated_fillers_normalized": 116671,
+  "global_filler_tokens_removed": 1020982,
+  "global_one_char_tokens_dropped": 158712,
+  "rows_after_genre_filter": 507020,
+  "rows_filtered_out_by_genre": 1899367,
+  "genre_filter": [
+    "rock"
+  ]
+}

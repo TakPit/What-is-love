@@ -1,0 +1,65 @@
+{
+  "comparison_name": "1977_1984_to_1985_1991",
+  "left_label": "1977_1984",
+  "right_label": "1985_1991",
+  "n_words_full": 10417,
+  "n_words_clean": 10010,
+  "distance_stats_full": {
+    "n": 10417,
+    "mean": 0.43529200973449633,
+    "median": 0.4321202039718628,
+    "std": 0.09716949366968294,
+    "min": 0.07184553146362305,
+    "p01": 0.2091619873046875,
+    "p05": 0.28205515146255494,
+    "p25": 0.3687745928764343,
+    "p75": 0.5001455843448639,
+    "p95": 0.5987355709075927,
+    "p99": 0.6755960869789124,
+    "max": 0.8245866745710373
+  },
+  "distance_stats_clean": {
+    "n": 10010,
+    "mean": 0.43409453323790126,
+    "median": 0.43114998936653137,
+    "std": 0.09509578541388253,
+    "min": 0.07184553146362305,
+    "p01": 0.21536575138568878,
+    "p05": 0.28463267385959623,
+    "p25": 0.3685419410467148,
+    "p75": 0.49743717908859253,
+    "p95": 0.5946727022528647,
+    "p99": 0.6672452905774116,
+    "max": 0.8245866745710373
+  },
+  "distance_vs_log_min_count_spearman_full": {
+    "rho": -0.16050626701182114,
+    "pvalue": 4.5578982156457446e-61
+  },
+  "distance_vs_log_min_count_spearman_clean": {
+    "rho": -0.16555131910600812,
+    "pvalue": 1.9417093620322296e-62
+  },
+  "distance_vs_log_mean_count_spearman_full": {
+    "rho": -0.1302958381493144,
+    "pvalue": 1.1249550229350477e-40
+  },
+  "distance_vs_log_mean_count_spearman_clean": {
+    "rho": -0.1345844251678316,
+    "pvalue": 1.1125211509527379e-41
+  },
+  "distance_vs_count_ratio_spearman_full": {
+    "rho": 0.23492256718772603,
+    "pvalue": 1.3526071679506115e-130
+  },
+  "distance_vs_count_ratio_spearman_clean": {
+    "rho": 0.2357691692719386,
+    "pvalue": 1.7327361914456898e-126
+  },
+  "files": {
+    "full_csv": "results\\phase1\\displacement\\sgns\\pairwise\\1977_1984_to_1985_1991\\1977_1984_to_1985_1991.full.csv",
+    "clean_csv": "results\\phase1\\displacement\\sgns\\pairwise\\1977_1984_to_1985_1991\\1977_1984_to_1985_1991.clean.csv",
+    "neighbors_json": "results\\phase1\\displacement\\sgns\\pairwise\\1977_1984_to_1985_1991\\1977_1984_to_1985_1991.neighbors.json",
+    "summary_json": "results\\phase1\\displacement\\sgns\\pairwise\\1977_1984_to_1985_1991\\1977_1984_to_1985_1991.summary.json"
+  }
+}

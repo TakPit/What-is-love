@@ -1,0 +1,65 @@
+{
+  "comparison_name": "1990_1999_to_2000_2009",
+  "left_label": "1990_1999",
+  "right_label": "2000_2009",
+  "n_words_full": 1237,
+  "n_words_clean": 1168,
+  "distance_stats_full": {
+    "n": 1237,
+    "mean": 0.186889320684231,
+    "median": 0.17581844329833984,
+    "std": 0.06590194870370984,
+    "min": 0.06616723537445068,
+    "p01": 0.07888836622238159,
+    "p05": 0.10367488861083984,
+    "p25": 0.13939917087554932,
+    "p75": 0.2193068265914917,
+    "p95": 0.30363025665283205,
+    "p99": 0.4026725172996522,
+    "max": 0.5741506516933441
+  },
+  "distance_stats_clean": {
+    "n": 1168,
+    "mean": 0.18630993912277155,
+    "median": 0.17536917328834534,
+    "std": 0.06496571523591267,
+    "min": 0.06616723537445068,
+    "p01": 0.07924232006072998,
+    "p05": 0.10399587750434876,
+    "p25": 0.13954488933086395,
+    "p75": 0.21863944828510284,
+    "p95": 0.3015619188547134,
+    "p99": 0.40175697207450867,
+    "max": 0.5741506516933441
+  },
+  "distance_vs_log_min_count_spearman_full": {
+    "rho": -0.092222335423193,
+    "pvalue": 0.0011654827047739148
+  },
+  "distance_vs_log_min_count_spearman_clean": {
+    "rho": -0.0708497699933496,
+    "pvalue": 0.015443251184787168
+  },
+  "distance_vs_log_mean_count_spearman_full": {
+    "rho": -0.045031912826857486,
+    "pvalue": 0.11341696181783305
+  },
+  "distance_vs_log_mean_count_spearman_clean": {
+    "rho": -0.02575667618334692,
+    "pvalue": 0.3791497840873762
+  },
+  "distance_vs_count_ratio_spearman_full": {
+    "rho": 0.25874778813475874,
+    "pvalue": 2.2622775394890217e-20
+  },
+  "distance_vs_count_ratio_spearman_clean": {
+    "rho": 0.25226902482398034,
+    "pvalue": 2.0539979022842656e-18
+  },
+  "files": {
+    "full_csv": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__within_genre_country_full_seed47\\pairwise\\1990_1999_to_2000_2009\\1990_1999_to_2000_2009.full.csv",
+    "clean_csv": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__within_genre_country_full_seed47\\pairwise\\1990_1999_to_2000_2009\\1990_1999_to_2000_2009.clean.csv",
+    "neighbors_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__within_genre_country_full_seed47\\pairwise\\1990_1999_to_2000_2009\\1990_1999_to_2000_2009.neighbors.json",
+    "summary_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__within_genre_country_full_seed47\\pairwise\\1990_1999_to_2000_2009\\1990_1999_to_2000_2009.summary.json"
+  }
+}

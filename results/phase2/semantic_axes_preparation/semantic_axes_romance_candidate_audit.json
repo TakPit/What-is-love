@@ -1,0 +1,62 @@
+{
+  "settings": {
+    "min_count": 100,
+    "allow_target_anchor_overlap": false
+  },
+  "targets": [
+    "love",
+    "heart",
+    "lover",
+    "baby",
+    "sweetheart"
+  ],
+  "axes": [
+    {
+      "axis_id": "romance_candidate_audit",
+      "label": "Romance candidate audit",
+      "positive_pole_name": "romance_candidates",
+      "negative_pole_name": "none",
+      "positive_anchors": [],
+      "negative_anchors": [
+        "lust",
+        "body",
+        "desire",
+        "sex",
+        "pleasure",
+        "chick",
+        "dirty",
+        "pussy",
+        "bodies",
+        "sexual",
+        "sexy",
+        "skin",
+        "touch",
+        "touching",
+        "kiss",
+        "kissing",
+        "lips",
+        "passion",
+        "temptation",
+        "heat",
+        "hot",
+        "bed",
+        "bedroom",
+        "naked",
+        "flesh",
+        "hips",
+        "thighs",
+        "sweat",
+        "sensual",
+        "physical",
+        "intimate",
+        "craving",
+        "crave",
+        "want",
+        "need",
+        "tease",
+        "seduce",
+        "seduction"
+      ]
+    }
+  ]
+}

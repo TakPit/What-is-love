@@ -1,0 +1,24 @@
+{
+  "alignment_run_dir": "results\\phase1\\alignment\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47",
+  "output_dir": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47",
+  "ordered_labels": [
+    "1969_1978",
+    "1979_1988",
+    "1989_2001",
+    "2002_2008",
+    "2009_2015",
+    "2016_2019"
+  ],
+  "num_labels": 6,
+  "total_wall_seconds": 19.373997688293457,
+  "top_level_files": {
+    "run_config_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\run_config.json",
+    "comparison_manifest_csv": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\comparison_manifest.csv",
+    "whole_range_summary_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\whole_range\\1969_1978_to_2016_2019.summary.json",
+    "stable_all_labels_summary_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\stable_all_labels\\stable_all_labels.summary.json",
+    "target_trajectories_csv": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\targets\\target_trajectories.csv",
+    "target_neighbors_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\targets\\target_neighbors.json",
+    "interpretation_notes_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\interpretation\\interpretation_notes.json",
+    "vocabulary_overview_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\vocabulary_overview.json"
+  }
+}

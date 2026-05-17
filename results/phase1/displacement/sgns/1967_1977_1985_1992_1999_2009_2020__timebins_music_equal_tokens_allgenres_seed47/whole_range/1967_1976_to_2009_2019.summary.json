@@ -1,0 +1,65 @@
+{
+  "comparison_name": "1967_1976_to_2009_2019",
+  "left_label": "1967_1976",
+  "right_label": "2009_2019",
+  "n_words_full": 9040,
+  "n_words_clean": 8670,
+  "distance_stats_full": {
+    "n": 9040,
+    "mean": 0.5485564321551505,
+    "median": 0.5479689836502075,
+    "std": 0.09575396125069092,
+    "min": 0.17077738046646118,
+    "p01": 0.334734815955162,
+    "p05": 0.39035519361495974,
+    "p25": 0.4835355430841446,
+    "p75": 0.6126686707139015,
+    "p95": 0.7086037144064903,
+    "p99": 0.777108812481165,
+    "max": 0.9256829619407654
+  },
+  "distance_stats_clean": {
+    "n": 8670,
+    "mean": 0.5475316190518517,
+    "median": 0.5468541979789734,
+    "std": 0.09399266581015872,
+    "min": 0.17077738046646118,
+    "p01": 0.33872066080570223,
+    "p05": 0.3917363077402115,
+    "p25": 0.4836234897375107,
+    "p75": 0.6105448603630066,
+    "p95": 0.7042170286178588,
+    "p99": 0.7721569648385047,
+    "max": 0.9256829619407654
+  },
+  "distance_vs_log_min_count_spearman_full": {
+    "rho": 0.1678600637882208,
+    "pvalue": 4.0154744226837324e-58
+  },
+  "distance_vs_log_min_count_spearman_clean": {
+    "rho": 0.1729768689167132,
+    "pvalue": 3.27613406853085e-59
+  },
+  "distance_vs_log_mean_count_spearman_full": {
+    "rho": 0.24208732355005105,
+    "pvalue": 1.0272072481529109e-120
+  },
+  "distance_vs_log_mean_count_spearman_clean": {
+    "rho": 0.24795041890134098,
+    "pvalue": 1.2861514144022178e-121
+  },
+  "distance_vs_count_ratio_spearman_full": {
+    "rho": 0.2107686960537301,
+    "pvalue": 2.6229651051510045e-91
+  },
+  "distance_vs_count_ratio_spearman_clean": {
+    "rho": 0.208760977964858,
+    "pvalue": 5.510827653397752e-86
+  },
+  "files": {
+    "full_csv": "results\\phase1\\displacement\\sgns\\whole_range\\1967_1976_to_2009_2019.full.csv",
+    "clean_csv": "results\\phase1\\displacement\\sgns\\whole_range\\1967_1976_to_2009_2019.clean.csv",
+    "neighbors_json": "results\\phase1\\displacement\\sgns\\whole_range\\1967_1976_to_2009_2019.neighbors.json",
+    "summary_json": "results\\phase1\\displacement\\sgns\\whole_range\\1967_1976_to_2009_2019.summary.json"
+  }
+}

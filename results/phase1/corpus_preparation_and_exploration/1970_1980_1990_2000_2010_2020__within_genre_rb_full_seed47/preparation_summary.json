@@ -1,0 +1,18 @@
+{
+  "input_files_seen": 10,
+  "rows_seen": 3179588,
+  "rows_missing_required": 116,
+  "rows_invalid_year": 0,
+  "rows_empty_lyrics": 0,
+  "rows_outside_requested_bins": 773085,
+  "rows_in_requested_bins": 2406387,
+  "rows_kept_for_training": 101146,
+  "global_repeated_fillers_normalized": 127915,
+  "global_filler_tokens_removed": 795551,
+  "global_one_char_tokens_dropped": 96470,
+  "rows_after_genre_filter": 101146,
+  "rows_filtered_out_by_genre": 2305241,
+  "genre_filter": [
+    "rb"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "input_dir": ".\\data",
+  "output_dir": "results\\phase1\\corpus_preparation_and_exploration\\1967_1977_1985_1992_1999_2009_2020__timebins_music_equal_tokens_allgenres_seed47",
+  "bin_edges": [
+    1967,
+    1977,
+    1985,
+    1992,
+    1999,
+    2009,
+    2020
+  ],
+  "bins": [
+    {
+      "label": "1967_1976",
+      "start": 1967,
+      "end_exclusive": 1977,
+      "end_inclusive": 1976
+    },
+    {
+      "label": "1977_1984",
+      "start": 1977,
+      "end_exclusive": 1985,
+      "end_inclusive": 1984
+    },
+    {
+      "label": "1985_1991",
+      "start": 1985,
+      "end_exclusive": 1992,
+      "end_inclusive": 1991
+    },
+    {
+      "label": "1992_1998",
+      "start": 1992,
+      "end_exclusive": 1999,
+      "end_inclusive": 1998
+    },
+    {
+      "label": "1999_2008",
+      "start": 1999,
+      "end_exclusive": 2009,
+      "end_inclusive": 2008
+    },
+    {
+      "label": "2009_2019",
+      "start": 2009,
+      "end_exclusive": 2020,
+      "end_inclusive": 2019
+    }
+  ],
+  "targets": [
+    "love",
+    "heart",
+    "baby",
+    "desire",
+    "kiss"
+  ],
+  "thresholds": [
+    5,
+    10,
+    20,
+    50
+  ],
+  "dedup_adjacent_lines": true,
+  "sample_n": 0,
+  "balance_mode": "equal_tokens",
+  "balance_stratify_by": "none",
+  "balance_seed": 47,
+  "genre_keep": [],
+  "genre_filter_active": false,
+  "genre_filter_note": "genre_keep is applied before corpus writing for all balance modes; with balance_mode=none this gives full-size within-genre corpora.",
+  "genre_song_quotas": {},
+  "balance_reference_bin": "1967_1976",
+  "balance_target_tokens": 11477776
+}

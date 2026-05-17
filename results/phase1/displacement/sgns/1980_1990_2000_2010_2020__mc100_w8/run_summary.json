@@ -1,0 +1,22 @@
+{
+  "alignment_run_dir": "results\\phase1\\alignment\\sgns\\1980_1990_2000_2010_2020__mc100_w8",
+  "output_dir": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8",
+  "ordered_labels": [
+    "1980_1989",
+    "1990_1999",
+    "2000_2009",
+    "2010_2019"
+  ],
+  "num_labels": 4,
+  "total_wall_seconds": 10.133512735366821,
+  "top_level_files": {
+    "run_config_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\run_config.json",
+    "comparison_manifest_csv": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\comparison_manifest.csv",
+    "whole_range_summary_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\whole_range\\1980_1989_to_2010_2019.summary.json",
+    "stable_all_labels_summary_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\stable_all_labels\\stable_all_labels.summary.json",
+    "target_trajectories_csv": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\targets\\target_trajectories.csv",
+    "target_neighbors_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\targets\\target_neighbors.json",
+    "interpretation_notes_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\interpretation\\interpretation_notes.json",
+    "vocabulary_overview_json": "results\\phase1\\displacement\\sgns\\1980_1990_2000_2010_2020__mc100_w8\\vocabulary_overview.json"
+  }
+}

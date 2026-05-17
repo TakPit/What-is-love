@@ -1,0 +1,13 @@
+label,axis_id,axis_label,target,score,axis_norm,positive_anchors_used_n,negative_anchors_used_n
+1980_1989,permanence_vs_transience,Permanence vs. transience,baby,-0.21503739058971405,0.6252623200416565,2,2
+1990_1999,permanence_vs_transience,Permanence vs. transience,baby,-0.10328035801649094,1.5991532802581787,2,2
+2000_2009,permanence_vs_transience,Permanence vs. transience,baby,0.03186994045972824,2.5587782859802246,2,2
+2010_2019,permanence_vs_transience,Permanence vs. transience,baby,-0.03897026926279068,3.482330083847046,2,2
+1980_1989,permanence_vs_transience,Permanence vs. transience,heart,-0.16165629029273987,0.6252623200416565,2,2
+1990_1999,permanence_vs_transience,Permanence vs. transience,heart,0.00017465594282839447,1.5991532802581787,2,2
+2000_2009,permanence_vs_transience,Permanence vs. transience,heart,0.056545186787843704,2.5587782859802246,2,2
+2010_2019,permanence_vs_transience,Permanence vs. transience,heart,0.04008089751005173,3.482330083847046,2,2
+1980_1989,permanence_vs_transience,Permanence vs. transience,love,-0.07959572225809097,0.6252623200416565,2,2
+1990_1999,permanence_vs_transience,Permanence vs. transience,love,0.24556829035282135,1.5991532802581787,2,2
+2000_2009,permanence_vs_transience,Permanence vs. transience,love,0.25706490874290466,2.5587782859802246,2,2
+2010_2019,permanence_vs_transience,Permanence vs. transience,love,0.06943882256746292,3.482330083847046,2,2

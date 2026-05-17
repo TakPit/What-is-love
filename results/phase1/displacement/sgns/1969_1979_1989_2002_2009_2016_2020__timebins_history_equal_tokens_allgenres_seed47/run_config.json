@@ -1,0 +1,29 @@
+{
+  "aligned_run_dir": "results\\phase1\\alignment\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47",
+  "output_dir": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47",
+  "ordered_labels": [
+    "1969_1978",
+    "1979_1988",
+    "1989_2001",
+    "2002_2008",
+    "2009_2015",
+    "2016_2019"
+  ],
+  "targets": [
+    "baby",
+    "desire",
+    "heart",
+    "kiss",
+    "love"
+  ],
+  "pair_min_count": 20,
+  "stable_min_count": 20,
+  "neighbors_topn": 25,
+  "inspect_top_k_per_pair": 200,
+  "inspect_top_k_range": 200,
+  "measurement": {
+    "primary": "cosine_distance_on_aligned_vectors",
+    "adjacent_rate_proxy": "cosine_distance_between_consecutive_labels",
+    "whole_range": "cosine_distance_between_1969_1978_and_2016_2019"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "comparison_name": "1969_1978_to_1979_1988",
+  "left_label": "1969_1978",
+  "right_label": "1979_1988",
+  "n_words_full": 10074,
+  "n_words_clean": 9678,
+  "distance_stats_full": {
+    "n": 10074,
+    "mean": 0.4439626283187797,
+    "median": 0.44173091650009155,
+    "std": 0.09920805222442533,
+    "min": 0.0990801453590393,
+    "p01": 0.20564743757247925,
+    "p05": 0.28314698934555055,
+    "p25": 0.377817302942276,
+    "p75": 0.5083622187376022,
+    "p95": 0.6112098425626755,
+    "p99": 0.6831689497828485,
+    "max": 0.8667752891778946
+  },
+  "distance_stats_clean": {
+    "n": 9678,
+    "mean": 0.4427657070704225,
+    "median": 0.440056711435318,
+    "std": 0.0973552733992612,
+    "min": 0.0990801453590393,
+    "p01": 0.20984782099723817,
+    "p05": 0.2853280514478683,
+    "p25": 0.37729282677173615,
+    "p75": 0.506436176598072,
+    "p95": 0.6075976431369782,
+    "p99": 0.6786667826771732,
+    "max": 0.8499384671449661
+  },
+  "distance_vs_log_min_count_spearman_full": {
+    "rho": -0.16952764703930331,
+    "pvalue": 7.800621793135148e-66
+  },
+  "distance_vs_log_min_count_spearman_clean": {
+    "rho": -0.17579412904712804,
+    "pvalue": 5.083741840799422e-68
+  },
+  "distance_vs_log_mean_count_spearman_full": {
+    "rho": -0.134298569781788,
+    "pvalue": 9.18374908738552e-42
+  },
+  "distance_vs_log_mean_count_spearman_clean": {
+    "rho": -0.13894168642429103,
+    "pvalue": 6.393618986958638e-43
+  },
+  "distance_vs_count_ratio_spearman_full": {
+    "rho": 0.2256105266692954,
+    "pvalue": 1.9456155598991483e-116
+  },
+  "distance_vs_count_ratio_spearman_clean": {
+    "rho": 0.2264423508715593,
+    "pvalue": 9.031598148119422e-113
+  },
+  "files": {
+    "full_csv": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\pairwise\\1969_1978_to_1979_1988\\1969_1978_to_1979_1988.full.csv",
+    "clean_csv": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\pairwise\\1969_1978_to_1979_1988\\1969_1978_to_1979_1988.clean.csv",
+    "neighbors_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\pairwise\\1969_1978_to_1979_1988\\1969_1978_to_1979_1988.neighbors.json",
+    "summary_json": "results\\phase1\\displacement\\sgns\\1969_1979_1989_2002_2009_2016_2020__timebins_history_equal_tokens_allgenres_seed47\\pairwise\\1969_1978_to_1979_1988\\1969_1978_to_1979_1988.summary.json"
+  }
+}
