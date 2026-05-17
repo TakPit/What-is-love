@@ -84,3 +84,6 @@ results/**/*.full.csv
 
 # Scratch notebook: keep ignored unless intentionally cleaned
 project.ipynb
+
+# GitHub cleanup/check logs
+github_*.txt
